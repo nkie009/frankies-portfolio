@@ -188,7 +188,7 @@ export default function App() {
           </div>
         </section>
       </main>
-      <footer className="footer wrap">© {year} Frankie Tsoi · Sydney · Built with React, set in Google Sans</footer>
+      <footer className="footer wrap">© {year} Frankie Tsoi · Sydney</footer>
     </>
   );
 }
