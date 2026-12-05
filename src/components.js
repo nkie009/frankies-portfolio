@@ -206,7 +206,7 @@ export function PromptDemo({ prompts }) {
 }
 
 /* Photo grid with a keyboard-friendly lightbox */
-export function Gallery({ items }) {
+export function Gallery({ items, variant }) {
   const [open, setOpen] = useState(null);
   const close = () => setOpen(null);
   const step = useCallback((d) => setOpen((o) => (o + d + items.length) % items.length), [items.length]);
@@ -227,7 +227,7 @@ export function Gallery({ items }) {
 
   return (
     <>
-      <div className="gallery">
+      <div className={variant ? `gallery ${variant}` : "gallery"}>
         {items.map((it, i) => (
           <button key={it.src} className={`g-item g-${i}`} onClick={() => setOpen(i)}>
             <img src={it.src} alt={it.title} loading="lazy" />
@@ -248,5 +248,47 @@ export function Gallery({ items }) {
         document.body
       )}
     </>
+  );
+}
+
+/* 3D render vs built: drag to fade from the SketchUp render to the real photo */
+export function RenderCompare({ item }) {
+  const [mix, setMix] = useState(0);
+  const [dragged, setDragged] = useState(false);
+  useEffect(() => {
+    if (dragged) return;
+    let t = 0;
+    let frame;
+    const loop = () => {
+      t += 0.012;
+      setMix(Math.round((Math.sin(t - Math.PI / 2) + 1) * 50));
+      frame = requestAnimationFrame(loop);
+    };
+    const start = setTimeout(() => (frame = requestAnimationFrame(loop)), 800);
+    return () => {
+      clearTimeout(start);
+      cancelAnimationFrame(frame);
+    };
+  }, [dragged]);
+  return (
+    <figure className="compare">
+      <div className="cmp-stage">
+        <img src={item.render} alt={`${item.title} SketchUp render`} />
+        <img src={item.built} alt={`${item.title} as built`} style={{ opacity: mix / 100 }} />
+        <span className="cmp-badge" style={{ opacity: 1 - mix / 100 }}>3D render</span>
+        <span className="cmp-badge cmp-built" style={{ opacity: mix / 100 }}>As built</span>
+      </div>
+      <div className="cmp-control">
+        <span>Render</span>
+        <input type="range" min="0" max="100" value={mix} aria-label={`Fade ${item.title} from render to built`}
+          onChange={(e) => { setDragged(true); setMix(+e.target.value); }} onPointerDown={() => setDragged(true)} />
+        <span>Built</span>
+      </div>
+      <figcaption>
+        <h3>{item.title}</h3>
+        <p className="cmp-where">{item.where}</p>
+        <p>{item.note}</p>
+      </figcaption>
+    </figure>
   );
 }

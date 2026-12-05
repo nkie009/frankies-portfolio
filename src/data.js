@@ -6,10 +6,10 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/frankie-tsoi/",
   github: "https://github.com/nkie009",
   intro:
-    "I build high-performance digital ads where design, code and AI meet. Ten years of graphic design, a software engineering bootcamp, and four-plus years producing rich media at SeenThis.",
+    "I build high-performance digital ads where design, code and AI meet. Ten years of graphic and 3D retail design, a software engineering bootcamp, and four-plus years producing rich media at SeenThis.",
   about: [
     "I'm a Technical Creative Producer at SeenThis, where I bring design, tech and digital production together to craft high-performance streaming ads for Australia and New Zealand.",
-    "Before that I spent more than ten years in graphic design: print, packaging and retail environments, including brand pop-ups at Sydney International Airport. I managed projects from concept through to install.",
+    "Before that I spent more than ten years in graphic and 3D design: packaging, POS and retail environments. I modelled stores and brand pop-ups in SketchUp, including luxury activations at Sydney International Airport, and managed them from concept through to install.",
     "To broaden my skills I completed General Assembly's Software Engineering Immersive. Today I combine that design eye with code and AI tooling to build faster, automate the repetitive parts and spend more time on the creative work that matters.",
   ],
 };
@@ -88,53 +88,118 @@ export const airport = [
   { src: "assets/airport/shiseido-future-proof-2.jpg", title: "Shiseido — second angle", note: "Counter wrap and floor graphic" },
 ];
 
+export const threeD = {
+  compare: [
+    {
+      title: "Marc Jacobs fragrance pop-up",
+      where: "Sydney International Airport",
+      render: "assets/3d/marc-jacobs-render.jpg",
+      built: "assets/3d/marc-jacobs-built.jpg",
+      note: "A garden theme with a vertical green wall and oversized flowers. I modelled the full space in SketchUp so the client could see it in place before anything was built.",
+    },
+    {
+      title: "Under Armour shop-in-shop",
+      where: "Amart Sports, Wetherill Park",
+      render: "assets/3d/under-armour-render.jpg",
+      built: "assets/3d/under-armour-built.jpg",
+      note: "Wall bay, bulkhead graphics and fixtures planned in SketchUp, with InDesign elevations and specs for the fit-out team.",
+    },
+  ],
+  projects: [
+    { src: "assets/3d/rivers-tex-render-wide.jpg", title: "Rivers-Tex outerwear pop-up", note: "Fixture layout, hanging and banners modelled in SketchUp" },
+    { src: "assets/3d/rivers-baldivis-render.jpg", title: "Rivers Baldivis store concept", note: "Full store layout with fixtures and posters" },
+    { src: "assets/3d/rivers-sip-splash-render.jpg", title: "Rivers Sip & Splash", note: "3D merchandising mock-up to plan the in-store display" },
+    { src: "assets/3d/marc-jacobs-render-2.jpg", title: "Marc Jacobs — alternate view", note: "Hanging floral canopy and fragrance tower" },
+    { src: "assets/3d/rivers-baldivis-front.jpg", title: "Rivers Baldivis — shopfront", note: "Window and entry elevation render" },
+    { src: "assets/3d/rivers-tex-render.jpg", title: "Rivers-Tex — plan view", note: "Customer flow through the fixtures" },
+    { src: "assets/3d/under-armour-built-2.jpg", title: "Under Armour — as built", note: "The finished shop-in-shop on the floor" },
+    { src: "assets/3d/appelles-packaging.jpg", title: "Appelles packaging", note: "Packaging design, die-line and 3D mock-up" },
+  ],
+};
+
 export const experience = [
   {
     company: "SeenThis",
     role: "Technical Creative Producer (Ad Ops), ANZ",
     dates: "May 2022 – Present",
     points: [
-      "Sole technical producer for Australia, building rich media and streaming ad formats in HTML, CSS and JavaScript, and in SeenThis Studio via AI and the Studio MCP.",
+      "Sole technical producer for Australia, building rich media and streaming ad formats in HTML, CSS and JavaScript, and in SeenThis Studio with AI and the Studio MCP.",
+      "Built the live-streamed banner ads for THE ICONIC's 'Got You Looking' campaign (Dentsu Creative, Love Media).",
       "Supports the sales team with Studio platform demos, scoping and creative advice.",
       "Manages publisher relationships and troubleshoots tag and tracking issues.",
       "Creates and edits video in After Effects and Premiere Pro; covers the Singapore team when needed.",
     ],
   },
   {
-    company: "Art & Soul Creations",
-    role: "Design Coordinator",
+    company: "Art & Soul Creative Engineers",
+    role: "Design Coordinator (Team Leader)",
     dates: "May 2019 – Dec 2021",
     points: [
-      "Led and allocated projects across the design team so every job met its deadline.",
-      "Supervised all production stages, including print, for luxury brand pop-ups at Sydney International Airport.",
-      "Reviewed final layouts and guided improvements.",
+      "Promoted to team leader: led the design team and allocated projects so every job met its deadline.",
+      "Supervised every production stage, from layout to arranging and overseeing print, for luxury brand pop-ups at Sydney International Airport.",
+      "Reviewed final layouts and guided improvements before sign-off.",
     ],
   },
   {
-    company: "Art & Soul Creations",
+    company: "Art & Soul Creative Engineers",
     role: "Graphic Designer / Finished Artist",
     dates: "Nov 2018 – May 2019",
-    points: ["Design concepts, finished art and 3D SketchUp visuals in InDesign, Illustrator and Photoshop."],
+    points: [
+      "Created design layouts, concepts and sample visuals using 3D SketchUp renders, illustration and photography.",
+      "Prepared finished art for retail activations and brand displays.",
+    ],
   },
   {
-    company: "Noni B Group",
-    role: "Packaging Designer, Rivers",
+    company: "Rivers (Specialty Fashion Group, now Noni B Group)",
+    role: "Packaging Designer / 3D SketchUp Designer",
     dates: "May 2016 – Oct 2018",
     points: [
-      "Packaging die-lines and brand labelling manuals.",
-      "Catalogues, POS and large-format window posters.",
-      "3D concept stores in SketchUp for leadership review.",
+      "Designed 3D concept stores in SketchUp so leadership could review layouts before fit-out, including the Baldivis store.",
+      "Created packaging die-lines and developed and managed brand labelling manuals.",
+      "Designed and developed the Sip & Splash campaign: packaging die-lines plus a 3D mock-up of how products would merchandise in store.",
+      "Designed catalogues, POS and large-format window posters.",
     ],
   },
   {
     company: "Under Armour",
-    role: "Graphic Designer",
+    role: "Graphic Designer, Retail Marketing",
     dates: "May 2015 – May 2016",
-    points: ["Floorplans, graphics and POS for shop-in-shop stores in Rebel Sport and Amart Sports, plus 3D mock-ups for events."],
+    points: [
+      "Designed floorplans, graphics and POS for shop-in-shop stores in Rebel Sport and Amart Sports.",
+      "Built 3D SketchUp mock-ups for stores, events, POS and the Rebel conference.",
+      "Coordinated vendors and the install process.",
+    ],
   },
-  { company: "Vanity Group", role: "Brand Designer", dates: "May 2014 – Mar 2015", points: ["Label and packaging design, presentation mock-ups and website layouts."] },
-  { company: "OSS Digital", role: "Graphic Designer", dates: "Mar 2013 – May 2014", points: ["Print-ready artwork, finished art, and 3D concept design and rendering."] },
-  { company: "Print Station", role: "Graphic Designer", dates: "Apr 2012 – Mar 2013", points: ["Flyers, business cards and posters; ran large-format printers."] },
+  {
+    company: "Vanity Group",
+    role: "Brand Designer",
+    dates: "May 2014 – Mar 2015",
+    points: [
+      "Designed label and packaging layouts, including Appelles packaging, and built packaging mock-ups for presentations.",
+      "Designed website interface layouts so clients could visualise their sites.",
+    ],
+  },
+  {
+    company: "OSS Digital",
+    role: "Graphic Designer",
+    dates: "Mar 2013 – May 2014",
+    points: [
+      "Prepared print-ready files and finished art.",
+      "Created 3D concept designs and renders so clients could visualise their spaces.",
+    ],
+  },
+  {
+    company: "Print Station",
+    role: "Graphic Designer & Large-Format Operator",
+    dates: "Apr 2012 – Mar 2013",
+    points: ["Designed posters, business cards and flyers for a wide range of clients, and ran the large-format printers."],
+  },
+  {
+    company: "The One Magazine",
+    role: "Layout Designer",
+    dates: "Dec 2009 – Apr 2011",
+    points: ["Designed magazine layouts and retouched cover shoots in Photoshop."],
+  },
 ];
 
 export const projects = [
@@ -146,13 +211,14 @@ export const projects = [
 export const skills = [
   { group: "Ad tech & production", items: ["Rich media ads", "SeenThis Studio", "Tag & tracker QA", "Platform demos", "Publisher relations", "Project management"] },
   { group: "Code & AI", items: ["HTML5", "CSS / SCSS", "JavaScript", "React", "Vue", "Ruby on Rails", "Git", "Claude + MCP", "Prompt design"] },
-  { group: "Design & motion", items: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "InDesign", "SketchUp", "Rhino", "V-Ray"] },
+  { group: "3D & spatial", items: ["SketchUp", "3D rendering", "V-Ray", "Rhino", "Store & pop-up design", "Fixture & POS design", "Floorplans & elevations"] },
+  { group: "Design & motion", items: ["Photoshop", "Illustrator", "InDesign", "After Effects", "Premiere Pro", "Packaging & die-lines", "Finished art"] },
 ];
 
 export const education = [
   { school: "General Assembly", detail: "Software Engineering Immersive", dates: "2021 – 2022" },
-  { school: "UNSW", detail: "Master of Design, Graphic Design", dates: "2010 – 2012" },
-  { school: "Western Sydney University", detail: "Bachelor of Design and Technology", dates: "2006 – 2009" },
+  { school: "UNSW (College of Fine Arts)", detail: "Master of Design, Graphic Design", dates: "2010 – 2012" },
+  { school: "Western Sydney University", detail: "Bachelor of Design and Technology, Industrial Graphics: product design, 3D modelling, exhibition design", dates: "2006 – 2009" },
   { school: "TAFE NSW", detail: "Diploma, Product Design and Development", dates: "2003 – 2005" },
 ];
 

@@ -1,6 +1,6 @@
 import "./App.css";
-import { profile, stats, studioFlow, studioWins, prompts, featured, previews, airport, experience, projects, skills, education, languages } from "./data";
-import { useReveal, FlexName, AdPlayground, PromptDemo, Gallery } from "./components";
+import { profile, stats, studioFlow, studioWins, prompts, featured, previews, airport, threeD, experience, projects, skills, education, languages } from "./data";
+import { useReveal, FlexName, AdPlayground, PromptDemo, Gallery, RenderCompare } from "./components";
 
 const year = new Date().getFullYear();
 
@@ -29,6 +29,7 @@ export default function App() {
           <nav>
             <a href="#ai">AI workflow</a>
             <a href="#play">Playground</a>
+            <a href="#3d">3D</a>
             <a href="#airport">Retail</a>
             <a href="#experience">Experience</a>
             <a href="#contact" className="nav-cta">Contact</a>
@@ -42,7 +43,7 @@ export default function App() {
             <div className="hero-text">
               <p className="eyebrow"><span className="dot" />{profile.location}</p>
               <FlexName text={profile.name} />
-              <p className="hero-role">{profile.role} <span>· design × code × AI</span></p>
+              <p className="hero-role">{profile.role} <span>· design × 3D × code × AI</span></p>
               <p className="hero-intro">{profile.intro}</p>
               <div className="hero-actions">
                 <a className="btn btn-primary" href={`mailto:${profile.email}`}>Get in touch</a>
@@ -117,12 +118,21 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="airport" label="05 — Retail design" title="Sydney Airport pop-ups."
+        <Section id="3d" label="05 — 3D design" title="SketchUp: from render to reality."
+          intro="Before ads, I designed retail spaces in 3D. Clients signed off on my SketchUp renders, then the real thing was built. Drag the slider to compare.">
+          <div className="compares">
+            {threeD.compare.map((c) => <RenderCompare key={c.title} item={c} />)}
+          </div>
+          <h3 className="subhead">More 3D work</h3>
+          <Gallery items={threeD.projects} variant="grid3" />
+        </Section>
+
+        <Section id="airport" label="06 — Retail design" title="Sydney Airport pop-ups."
           intro="Before ad tech, I designed and produced luxury brand activations at Sydney International Airport with Art & Soul Creations. Click any photo to enlarge.">
           <Gallery items={airport} />
         </Section>
 
-        <Section id="experience" label="06 — Experience" title="Where I've worked.">
+        <Section id="experience" label="07 — Experience" title="Where I've worked.">
           <ol className="timeline">
             {experience.map((e) => (
               <li key={e.role + e.dates}>
@@ -137,7 +147,7 @@ export default function App() {
           </ol>
         </Section>
 
-        <Section id="code" label="07 — Code projects" title="Where the coding started.">
+        <Section id="code" label="08 — Code projects" title="Where the coding started.">
           <div className="projects">
             {projects.map((p) => (
               <a key={p.title} className="project" href={p.link} target="_blank" rel="noreferrer">
@@ -153,7 +163,7 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="skills" label="08 — Skills" title="Toolkit.">
+        <Section id="skills" label="09 — Skills" title="Toolkit.">
           <div className="skills">
             {skills.map((g) => (
               <div key={g.group}>
@@ -179,7 +189,7 @@ export default function App() {
 
         <section id="contact" className="contact">
           <div className="wrap">
-            <p className="label">09 — Contact</p>
+            <p className="label">10 — Contact</p>
             <h2>Let's build something.</h2>
             <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
             <div className="contact-links">
