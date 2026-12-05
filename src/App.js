@@ -43,7 +43,7 @@ export default function App() {
             <div className="hero-text">
               <p className="eyebrow"><span className="dot" />{profile.location}</p>
               <FlexName text={profile.name} />
-              <p className="hero-role">{profile.role} <span>· design × 3D × code × AI</span></p>
+              <p className="hero-role">{profile.role} <span>· Design, 3D, code and AI</span></p>
               <p className="hero-intro">{profile.intro}</p>
               <div className="hero-actions">
                 <a className="btn btn-primary" href={`mailto:${profile.email}`}>Get in touch</a>
@@ -65,8 +65,8 @@ export default function App() {
           </div>
         </section>
 
-        <Section id="ai" label="01 — AI workflow" title="How I use the Studio MCP every day."
-          intro="The Studio MCP connects Claude to SeenThis Studio, so I can brief, build, check and share ads in a conversation instead of clicking through every size by hand.">
+        <Section id="ai" label="01 - AI workflow" title="How I use the Studio MCP"
+          intro="The Studio MCP connects Claude to SeenThis Studio. I can brief, build, check and share ads just by chatting, instead of building every size by hand.">
           <ol className="flow">
             {studioFlow.map((f, i) => (
               <li key={f.step}>
@@ -86,18 +86,18 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="prompts" label="02 — Prompting" title="Prompts I actually write."
-          intro="Good results come from good briefs. Pick a prompt to watch what it kicks off.">
+        <Section id="prompts" label="02 - Prompting" title="Prompts I use"
+          intro="A good result starts with a clear brief. Click a prompt to see what happens next.">
           <PromptDemo prompts={prompts} />
         </Section>
 
-        <Section id="play" label="03 — Playground" title="Build a banner, live." tone="tone-blue"
-          intro="A small taste of the HTML, CSS and JavaScript I write every day. Change the theme, headline or button effect, then peek at the code.">
+        <Section id="play" label="03 - Playground" title="Try building a banner" tone="tone-blue"
+          intro="This is the kind of HTML, CSS and JavaScript I write every day. Change the colour, headline or button effect, then have a look at the code.">
           <AdPlayground />
         </Section>
 
-        <Section id="previews" label="04 — Selected work" title="Selected work."
-          intro="A featured campaign, plus past builds you can open in the same preview viewer clients use.">
+        <Section id="previews" label="04 - Selected work" title="Selected work"
+          intro="Some past campaigns I built. They open in the same preview page our clients see.">
           <a className="featured" href={featured.url} target="_blank" rel="noreferrer">
             <span className="featured-tag">Featured in {featured.source}</span>
             <h3>{featured.title}</h3>
@@ -118,8 +118,8 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="3d" label="05 — 3D design" title="SketchUp: from render to reality."
-          intro="Before ads, I designed retail spaces in 3D. Clients signed off on my SketchUp renders, then the real thing was built. Drag the slider to compare.">
+        <Section id="3d" label="05 - 3D design" title="SketchUp renders vs the real thing"
+          intro="Before ads, I designed retail spaces in 3D. Clients approved my SketchUp renders, then the stores were built. Drag the slider to compare.">
           <div className="compares">
             {threeD.compare.map((c) => <RenderCompare key={c.title} item={c} />)}
           </div>
@@ -127,12 +127,12 @@ export default function App() {
           <Gallery items={threeD.projects} variant="grid3" />
         </Section>
 
-        <Section id="airport" label="06 — Retail design" title="Sydney Airport pop-ups."
-          intro="Before ad tech, I designed and produced luxury brand activations at Sydney International Airport with Art & Soul Creations. Click any photo to enlarge.">
+        <Section id="airport" label="06 - Retail design" title="Sydney Airport pop-ups"
+          intro="At Art & Soul I designed and looked after brand pop-ups at Sydney International Airport. Click a photo to see it bigger.">
           <Gallery items={airport} />
         </Section>
 
-        <Section id="experience" label="07 — Experience" title="Where I've worked.">
+        <Section id="experience" label="07 - Experience" title="Work history">
           <ol className="timeline">
             {experience.map((e) => (
               <li key={e.role + e.dates}>
@@ -147,7 +147,7 @@ export default function App() {
           </ol>
         </Section>
 
-        <Section id="code" label="08 — Code projects" title="Where the coding started.">
+        <Section id="code" label="08 - Code projects" title="Coding projects">
           <div className="projects">
             {projects.map((p) => (
               <a key={p.title} className="project" href={p.link} target="_blank" rel="noreferrer">
@@ -163,7 +163,7 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="skills" label="09 — Skills" title="Toolkit.">
+        <Section id="skills" label="09 - Skills" title="Skills">
           <div className="skills">
             {skills.map((g) => (
               <div key={g.group}>
@@ -189,8 +189,8 @@ export default function App() {
 
         <section id="contact" className="contact">
           <div className="wrap">
-            <p className="label">10 — Contact</p>
-            <h2>Let's build something.</h2>
+            <p className="label">10 - Contact</p>
+            <h2>Let's work together</h2>
             <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
             <div className="contact-links">
               <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
