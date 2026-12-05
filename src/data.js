@@ -65,7 +65,7 @@ export const prompts = [
 
 export const featured = {
   title: "THE ICONIC — Got You Looking, live",
-  body: "Live-streamed shoppable banner ads where THE ICONIC's customers modelled their looks in real time, created by Dentsu Creative and Love Media. I worked on the project at SeenThis.",
+  body: "Live-streamed shoppable banner ads where THE ICONIC's customers modelled their looks in real time, created by Dentsu Creative and Love Media. At SeenThis, I built the live banner ads that streamed the looks.",
   source: "AdNews",
   url: "https://www.adnews.com.au/campaigns/the-iconic-livestreams-customer-looks-via-dentsu-creative",
 };
