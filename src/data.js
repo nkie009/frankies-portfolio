@@ -21,18 +21,18 @@ export const stats = [
 ];
 
 export const studioFlow = [
-  { step: "Brief", body: "I give Claude the brief, the sizes and the brand's website. It's connected to SeenThis Studio through the Studio MCP, so it works right inside the platform." },
-  { step: "Brand pull", body: "It grabs the fonts, logo, colours and button style from the brand's site, so I don't have to go looking for assets." },
-  { step: "Build", body: "It builds all the sizes at once (970×250, 300×600, 300×250, 320×50, 728×90, 160×600) as normal Studio layers, so I can still edit everything." },
-  { step: "Check", body: "I check every size, fix the animation and copy, and test the click trackers before they go on. I never change trackers the client gives us." },
-  { step: "Share", body: "I send the client a preview link. Their comments come back to me, I fix them and close them off." },
+  { step: "Brief", icon: "brief", short: "Brief, sizes and brand site into Claude", body: "I give Claude the brief, the sizes and the brand's website. It's connected to SeenThis Studio through the Studio MCP, so it works right inside the platform." },
+  { step: "Brand pull", icon: "brand", short: "Fonts, logo and colours from the site", body: "It grabs the fonts, logo, colours and button style from the brand's site, so I don't have to go looking for assets." },
+  { step: "Build", icon: "build", short: "Every size at once, as editable layers", body: "It builds all the sizes at once (970×250, 300×600, 300×250, 320×50, 728×90, 160×600) as normal Studio layers, so I can still edit everything." },
+  { step: "Check", icon: "check", short: "I review, fix and test trackers", body: "I check every size, fix the animation and copy, and test the click trackers before they go on. I never change trackers the client gives us." },
+  { step: "Share", icon: "share", short: "Preview link out, comments closed off", body: "I send the client a preview link. Their comments come back to me, I fix them and close them off." },
 ];
 
 export const studioWins = [
-  { title: "Less time resizing", body: "I used to rebuild the same ad six times for six sizes. Now one brief gives me all six and I just review them." },
-  { title: "Quick weekly updates", body: "Weekly offer changes and always-on updates now take a prompt instead of an afternoon." },
-  { title: "Templates for clients", body: "I set up Studio templates so clients can copy and change their own ads, like the chapter times in a video carousel." },
-  { title: "More time for the hard stuff", body: "Creative ideas, tricky interactive builds and talking with clients. The parts AI can't do for me." },
+  { kind: "sizes", title: "Less time resizing", from: "6 builds", to: "1 brief", body: "I used to rebuild the same ad six times for six sizes. Now one brief gives me all six and I just review them." },
+  { kind: "time", title: "Quick weekly updates", from: "An afternoon", to: "One prompt", body: "Weekly offer changes and always-on updates now take a prompt instead of an afternoon." },
+  { kind: "template", title: "Templates for clients", from: "1 template", to: "Client copies", body: "I set up Studio templates so clients can copy and change their own ads, like the chapter times in a video carousel." },
+  { kind: "split", title: "More time for the hard stuff", from: "Before", to: "Now", body: "Creative ideas, tricky interactive builds and talking with clients. The parts AI can't do for me." },
 ];
 
 export const prompts = [
@@ -71,10 +71,10 @@ export const featured = {
 };
 
 export const previews = [
-  { title: "CUPRA Formentor - multi-video click", tag: "MCP build", meta: "Video chapter carousel · 300×600, 371×660", url: "https://studio.seenthis.co/preview/cmx6zng8e00ra1abt7fw2rvin.2:a52b951f4202a22d69beb3a85da25f0cbee405f44dd9980d1cd7102a702a9f5a" },
-  { title: "Stake DK - live odds", tag: "MCP build", meta: "Live data feed · 6 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
-  { title: "SBS - Australian Wars", tag: "After Effects", meta: "Narrative video · full IAB size set", url: "https://ad-previews.seenthis.co/play/Dbsbk_LTF.0:c22451c8d5fef60cf71e45f581967713d7cf3e3598ec82d976f26e577a0c4444" },
-  { title: "Adobe CPG India Q4'25 - swatch hover", tag: "Interactive", meta: "Hover-to-reveal swatches · 970×250, 728×90, 300×600, 300×250", url: "https://ad-previews.seenthis.co/play/EBR3liHCv.0:aef3111ac7dd5e1764aac332c8470c972f347922144c3b4077db38b45595b9e9" },
+  { thumb: "assets/work/cupra-formentor.jpg", title: "CUPRA Formentor - multi-video click", tag: "MCP build", meta: "Video chapter carousel · 300×600, 371×660", url: "https://studio.seenthis.co/preview/cmx6zng8e00ra1abt7fw2rvin.2:a52b951f4202a22d69beb3a85da25f0cbee405f44dd9980d1cd7102a702a9f5a" },
+  { thumb: "assets/work/stake-live-odds.jpg", title: "Stake DK - live odds", tag: "MCP build", meta: "Live data feed · 6 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
+  { thumb: "assets/work/sbs-australian-wars.jpg", title: "SBS - Australian Wars", tag: "After Effects", meta: "Narrative video · full IAB size set", url: "https://ad-previews.seenthis.co/play/Dbsbk_LTF.0:c22451c8d5fef60cf71e45f581967713d7cf3e3598ec82d976f26e577a0c4444" },
+  { thumb: "assets/work/adobe-swatch-hover.jpg", title: "Adobe CPG India Q4'25 - swatch hover", tag: "Interactive", meta: "Hover-to-reveal swatches · 970×250, 728×90, 300×600, 300×250", url: "https://ad-previews.seenthis.co/play/EBR3liHCv.0:aef3111ac7dd5e1764aac332c8470c972f347922144c3b4077db38b45595b9e9" },
 ];
 
 export const airport = [

@@ -1,6 +1,7 @@
 import "./App.css";
 import { profile, stats, studioFlow, studioWins, prompts, featured, previews, airport, threeD, experience, skills, education, languages } from "./data";
 import { useReveal, FlexName, AdPlayground, PromptDemo, Gallery, RenderCompare } from "./components";
+import { FlowGraphic, WinsGraphic } from "./workflow";
 
 const year = new Date().getFullYear();
 
@@ -66,24 +67,9 @@ export default function App() {
         </section>
 
         <Section id="ai" label="01 - AI workflow" title="How I use the Studio MCP"
-          intro="The Studio MCP connects Claude to SeenThis Studio. I can brief, build, check and share ads just by chatting, instead of building every size by hand.">
-          <ol className="flow">
-            {studioFlow.map((f, i) => (
-              <li key={f.step}>
-                <span className="flow-num">{i + 1}</span>
-                <h3>{f.step}</h3>
-                <p>{f.body}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="wins">
-            {studioWins.map((w) => (
-              <article key={w.title}>
-                <h3>{w.title}</h3>
-                <p>{w.body}</p>
-              </article>
-            ))}
-          </div>
+          intro="Claude, connected to SeenThis Studio. I brief, build, check and share ads by chatting.">
+          <FlowGraphic steps={studioFlow} />
+          <WinsGraphic wins={studioWins} />
         </Section>
 
         <Section id="prompts" label="02 - Prompting" title="Prompts I use"
@@ -107,7 +93,8 @@ export default function App() {
           <div className="previews">
             {previews.map((p) => (
               <a key={p.url} className="preview" href={p.url} target="_blank" rel="noreferrer">
-                <div>
+                {p.thumb && <img className="preview-thumb" src={p.thumb} alt="" loading="lazy" />}
+                <div className="preview-text">
                   <span className="preview-tag">{p.tag}</span>
                   <h3>{p.title}</h3>
                   <p>{p.meta}</p>
