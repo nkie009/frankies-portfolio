@@ -202,12 +202,6 @@ export const experience = [
   },
 ];
 
-export const projects = [
-  { title: "A-Z Learning", tags: "React · Rails API", body: "An educational site for children aged 2-5, with an A-Z dictionary, a random-pick button and a mini-game.", img: "assets/a-zproject.png", link: "https://a-z-learning.netlify.app/", linkLabel: "Live site" },
-  { title: "Love Phoebe", tags: "Ruby on Rails", body: "An e-commerce store built in one week, with sign-up and login, encrypted passwords and a cart.", img: "assets/lovephoebe.png", link: "https://github.com/nkie009/love-phoebe", linkLabel: "Code" },
-  { title: "Tic Tac Toe", tags: "JavaScript", body: "A two-player browser game with player names and sound effects.", img: "assets/tictactoe.png", link: "https://nkie009.github.io/tic-tac-toe/", linkLabel: "Play" },
-];
-
 export const skills = [
   { group: "Ad tech & production", items: ["Rich media ads", "SeenThis Studio", "Tag & tracker QA", "Platform demos", "Publisher relations", "Project management"] },
   { group: "Code & AI", items: ["HTML5", "CSS / SCSS", "JavaScript", "React", "Vue", "Ruby on Rails", "Git", "Claude + MCP", "Prompt design"] },

@@ -1,5 +1,5 @@
 import "./App.css";
-import { profile, stats, studioFlow, studioWins, prompts, featured, previews, airport, threeD, experience, projects, skills, education, languages } from "./data";
+import { profile, stats, studioFlow, studioWins, prompts, featured, previews, airport, threeD, experience, skills, education, languages } from "./data";
 import { useReveal, FlexName, AdPlayground, PromptDemo, Gallery, RenderCompare } from "./components";
 
 const year = new Date().getFullYear();
@@ -147,23 +147,7 @@ export default function App() {
           </ol>
         </Section>
 
-        <Section id="code" label="08 - Code projects" title="Coding projects">
-          <div className="projects">
-            {projects.map((p) => (
-              <a key={p.title} className="project" href={p.link} target="_blank" rel="noreferrer">
-                <div className="project-img"><img src={p.img} alt={p.title} loading="lazy" /></div>
-                <div className="project-text">
-                  <p className="project-tags">{p.tags}</p>
-                  <h3>{p.title}</h3>
-                  <p>{p.body}</p>
-                  <span className="project-link">{p.linkLabel} →</span>
-                </div>
-              </a>
-            ))}
-          </div>
-        </Section>
-
-        <Section id="skills" label="09 - Skills" title="Skills">
+        <Section id="skills" label="08 - Skills" title="Skills">
           <div className="skills">
             {skills.map((g) => (
               <div key={g.group}>
@@ -189,7 +173,7 @@ export default function App() {
 
         <section id="contact" className="contact">
           <div className="wrap">
-            <p className="label">10 - Contact</p>
+            <p className="label">09 - Contact</p>
             <h2>Let's work together</h2>
             <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
             <div className="contact-links">
