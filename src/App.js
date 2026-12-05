@@ -1,5 +1,5 @@
 import "./App.css";
-import { profile, stats, studioFlow, studioWins, prompts, previews, airport, experience, projects, skills, education, languages } from "./data";
+import { profile, stats, studioFlow, studioWins, prompts, featured, previews, airport, experience, projects, skills, education, languages } from "./data";
 import { useReveal, FlexName, AdPlayground, PromptDemo, Gallery } from "./components";
 
 const year = new Date().getFullYear();
@@ -96,12 +96,19 @@ export default function App() {
           <AdPlayground />
         </Section>
 
-        <Section id="previews" label="04 — Recent work" title="Live preview links."
-          intro="Recent SeenThis campaigns, opened in the same preview viewer clients use.">
+        <Section id="previews" label="04 — Selected work" title="Selected work."
+          intro="A featured campaign, plus past builds you can open in the same preview viewer clients use.">
+          <a className="featured" href={featured.url} target="_blank" rel="noreferrer">
+            <span className="featured-tag">Featured in {featured.source}</span>
+            <h3>{featured.title}</h3>
+            <p>{featured.body}</p>
+            <span className="featured-link">Read the story ↗</span>
+          </a>
           <div className="previews">
             {previews.map((p) => (
               <a key={p.url} className="preview" href={p.url} target="_blank" rel="noreferrer">
                 <div>
+                  <span className="preview-tag">{p.tag}</span>
                   <h3>{p.title}</h3>
                   <p>{p.meta}</p>
                 </div>

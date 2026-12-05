@@ -39,7 +39,7 @@ export const prompts = [
   {
     label: "Build hybrids",
     text: "Build hybrids for the Summer Sale. Pull fonts, logo, colours and the CTA button style from the brand's website. Headline: \"Summer starts here\". Use the supplied 15s video and end on the logo with Shop now. Check the click tracker works before applying it, and don't modify it.",
-    log: ["Reading brief", "Fetching brand fonts, logo and colours", "Creating 6 sizes from 970×250 to 160×600", "Adding video, headline and end frame", "Testing click tracker: fires ✓", "Preview ready for review"],
+    log: ["Reading brief", "Fetching brand fonts, logo and colours", "Creating 6 sizes from 970×250 to 160×600", "Adding video, headline and end frame", "Testing click tracker: fires", "Preview ready for review"],
   },
   {
     label: "Animate from reference",
@@ -52,17 +52,29 @@ export const prompts = [
     log: ["Inspecting carousel structure", "Moving chapter times into one config", "Locking layout, exposing editable fields", "Saving as Studio template", "Cloning once to test", "Template ready to share"],
   },
   {
+    label: "Studio feed",
+    text: "Connect the live odds feed to this banner set as a Studio data source. Show home, draw and away odds for the next match, refresh every few minutes, and fall back to the animated end frame if the feed is empty.",
+    log: ["Creating data source from the feed", "Mapping home, draw and away fields", "Binding odds to text layers in every size", "Setting refresh interval and fallback", "Previewing with live data", "Ready for review"],
+  },
+  {
     label: "Tracker QA",
     text: "Open the preview, capture every network request when the ad is clicked, and list which trackers fire. Flag anything that doesn't, but don't change it.",
-    log: ["Loading preview in a headless browser", "Recording network traffic", "Clicking each creative", "3 of 3 trackers fired ✓", "No issues to flag", "QA report ready"],
+    log: ["Loading preview in a headless browser", "Recording network traffic", "Clicking each creative", "3 of 3 trackers fired", "No issues to flag", "QA report ready"],
   },
 ];
 
+export const featured = {
+  title: "THE ICONIC — Got You Looking, live",
+  body: "Live-streamed shoppable banner ads where THE ICONIC's customers modelled their looks in real time, created by Dentsu Creative and Love Media. I worked on the project at SeenThis.",
+  source: "AdNews",
+  url: "https://www.adnews.com.au/campaigns/the-iconic-livestreams-customer-looks-via-dentsu-creative",
+};
+
 export const previews = [
-  { title: "ARB — Christmas & Prado", meta: "36 video creatives · Billboard, Half page, MREC", url: "https://studio.seenthis.co/preview/cmhtyr9ge3n3kpj1xt0tqqrj7.0:8fab716a2e04aee899d703bc7326d14cd807aa31a482b186a82d6afaf5337bbb" },
-  { title: "Mitsubishi — Outlander", meta: "6 video creatives · 970×250, 300×600, 300×250", url: "https://studio.seenthis.co/preview/cmvhdlm08001d11dkv5l4f54h.0:0335563dab45f298673e9477b14e18c3048f8f6340498d9bfab7028f2a488c69" },
-  { title: "Volkswagen — Amarok", meta: "Video · MREC & Half page", url: "https://studio.seenthis.co/preview/cmm00996clxbmqz1w3ev3jook.0:5a18a7a887d151e6c9b97b6769ed8651e91175e70777eb04a6a34bd671b36ebc" },
-  { title: "Chevrolet — Silverado", meta: "Video · 300×250", url: "https://studio.seenthis.co/preview/cmmlcvq2wvqm9pg1z4oxr3tvn.0:dc9c48c5db3c76a623fd36cde7b8acc0d792b8f08c04e19244bb2706f6986ed0" },
+  { title: "CUPRA Formentor — multi-video click", tag: "MCP build", meta: "Video chapter carousel · 300×600, 371×660", url: "https://studio.seenthis.co/preview/cmx6zng8e00ra1abt7fw2rvin.2:a52b951f4202a22d69beb3a85da25f0cbee405f44dd9980d1cd7102a702a9f5a" },
+  { title: "Stake DK — live odds", tag: "MCP build", meta: "Live data feed · 6 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
+  { title: "SBS — Australian Wars", tag: "After Effects", meta: "Narrative video · full IAB size set", url: "https://ad-previews.seenthis.co/play/Dbsbk_LTF.0:c22451c8d5fef60cf71e45f581967713d7cf3e3598ec82d976f26e577a0c4444" },
+  { title: "Adobe CPG India Q4'25 — swatch hover", tag: "Interactive", meta: "Hover-to-reveal swatches · 970×250, 728×90, 300×600, 300×250", url: "https://ad-previews.seenthis.co/play/EBR3liHCv.0:aef3111ac7dd5e1764aac332c8470c972f347922144c3b4077db38b45595b9e9" },
 ];
 
 export const airport = [
