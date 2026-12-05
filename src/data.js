@@ -59,7 +59,7 @@ export const prompts = [
   {
     label: "Tracker QA",
     text: "Open the preview, capture every network request when the ad is clicked, and list which trackers fire. Flag anything that doesn't, but don't change it.",
-    log: ["Loading preview in a headless browser", "Recording network traffic", "Clicking each creative", "3 of 3 trackers fired", "No issues to flag", "QA report ready"],
+    log: ["Opening the preview", "Recording network traffic", "Clicking each creative", "3 of 3 trackers fired", "No issues to flag", "QA report ready"],
   },
 ];
 
@@ -145,7 +145,7 @@ export const projects = [
 
 export const skills = [
   { group: "Ad tech & production", items: ["Rich media ads", "SeenThis Studio", "Tag & tracker QA", "Platform demos", "Publisher relations", "Project management"] },
-  { group: "Code & AI", items: ["HTML5", "CSS / SCSS", "JavaScript", "React", "Vue", "Ruby on Rails", "Git", "Playwright", "Claude + MCP", "Prompt design"] },
+  { group: "Code & AI", items: ["HTML5", "CSS / SCSS", "JavaScript", "React", "Vue", "Ruby on Rails", "Git", "Claude + MCP", "Prompt design"] },
   { group: "Design & motion", items: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "InDesign", "SketchUp", "Rhino", "V-Ray"] },
 ];
 
