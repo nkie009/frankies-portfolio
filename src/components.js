@@ -96,8 +96,6 @@ document.body.addEventListener("click", () =>
       <div className="pg-stage">
         <div className="pg-size">300 × 250</div>
         <div key={run} className={`ad fx-${effects[effect].toLowerCase()}`} style={{ "--bg": t.bg, "--fg": t.fg, "--cta": t.cta, "--cta-text": t.ctaText }}>
-          <span className="ad-shape ad-circle" />
-          <span className="ad-shape ad-square" />
           <p className="ad-kicker">Frankie & Co.</p>
           <p className="ad-headline">{headlines[headline]}</p>
           <span className="ad-cta">Shop now</span>
