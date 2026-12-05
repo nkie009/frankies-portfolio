@@ -46,7 +46,8 @@ export default function App() {
               <p className="hero-intro">{profile.intro}</p>
               <div className="hero-actions">
                 <a className="btn btn-primary" href={`mailto:${profile.email}`}>Get in touch</a>
-                <a className="btn" href="#play">Try the playground</a>
+                <a className="btn" href="Frankie-Tsoi-CV.pdf" download>Download CV ↓</a>
+                <a className="btn btn-ghost" href="#play">Try the playground</a>
               </div>
               <p className="hint">↖ Move your cursor over my name</p>
             </div>
@@ -184,6 +185,7 @@ export default function App() {
             <div className="contact-links">
               <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
               <a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a href="Frankie-Tsoi-CV.pdf" download>Download CV ↓</a>
             </div>
           </div>
         </section>
