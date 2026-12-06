@@ -134,6 +134,20 @@ ul, ol { list-style: none; }
 .win-legend b { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 .win-legend b.craft { margin-left: 8px; }
 
+/* Earlier roles */
+.earlier ul li { display: grid; grid-template-columns: 1fr 1fr auto; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.earlier .subhead { margin-top: 36px; }
+.earlier-role { font-weight: 700; }
+.earlier-co { color: var(--blue); }
+.earlier-dates { color: var(--grey); font-size: 14px; font-variant-numeric: tabular-nums; }
+
+/* Six-photo gallery */
+.gallery.six .g-item { grid-column: auto; grid-row: auto; }
+.gallery.six .g-0 { grid-column: span 2; grid-row: span 2; }
+.gallery.six .g-3 { grid-column: 3 / span 2; grid-row: 2; }
+.gallery.six .g-4 { grid-column: 1 / span 2; grid-row: 3; }
+.gallery.six .g-5 { grid-column: 3 / span 2; grid-row: 3; }
+
 /* Prompt demo */
 .prompts-mini { margin-top: 48px; }
 .prompts-mini h3 { font-size: 18px; margin-bottom: 14px; }
@@ -237,7 +251,7 @@ ul, ol { list-style: none; }
 .compare figcaption p:last-child { color: var(--grey); font-size: 15px; }
 .gallery.grid3 { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 200px; }
 .gallery.grid3 .g-item { grid-column: auto; grid-row: auto; background: #e9eaee; }
-.gallery.grid3 .g-item img { object-fit: contain; }
+.gallery.grid3 .g-item img { object-fit: cover; }
 .gallery.grid3 .g-0, .gallery.grid3 .g-1 { grid-column: span 2; grid-row: span 2; }
 .gallery.grid3 .g-2 { grid-column: span 2; }
 
@@ -325,7 +339,9 @@ ul, ol { list-style: none; }
   .preview-thumb { width: 56px; height: 112px; }
   .preview .arrow { width: 36px; height: 36px; font-size: 15px; }
   .timeline > li { grid-template-columns: 1fr; gap: 4px; }
-  .edu ul li { grid-template-columns: 1fr; gap: 2px; }
+  .edu ul li, .earlier ul li { grid-template-columns: 1fr; gap: 2px; }
+  .gallery.six .g-0, .gallery.six .g-3, .gallery.six .g-4, .gallery.six .g-5 { grid-column: span 2; grid-row: auto; }
+  .gallery.six .g-0 { grid-row: span 2; }
   .ad { transform: scale(0.95); }
 }
 @media (prefers-reduced-motion: reduce) {

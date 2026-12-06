@@ -103,7 +103,7 @@ export default function App() {
 
         <Section id="experience" label="03 - Experience" title="Work history">
           <ol className="timeline">
-            {experience.map((e) => (
+            {experience.filter((e) => !e.earlier).map((e) => (
               <li key={e.role + e.dates}>
                 <div className="t-dates">{e.dates}</div>
                 <div className="t-body">
@@ -114,6 +114,18 @@ export default function App() {
               </li>
             ))}
           </ol>
+          <div className="earlier">
+            <h3 className="subhead">Earlier roles</h3>
+            <ul>
+              {experience.filter((e) => e.earlier).map((e) => (
+                <li key={e.role + e.dates}>
+                  <span className="earlier-role">{e.role}</span>
+                  <span className="earlier-co">{e.company}</span>
+                  <span className="earlier-dates">{e.dates}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </Section>
 
         <Section id="3d" label="04 - 3D design" title="SketchUp renders vs the real thing"
@@ -127,7 +139,7 @@ export default function App() {
 
         <Section id="airport" label="05 - Retail design" title="Sydney Airport pop-ups"
           intro="At Art & Soul I designed and looked after brand pop-ups at Sydney International Airport. Click a photo to see it bigger.">
-          <Gallery items={airport} />
+          <Gallery items={airport} variant="six" />
         </Section>
 
         <Section id="play" label="06 - Playground" title="Try building a banner" tone="tone-blue"

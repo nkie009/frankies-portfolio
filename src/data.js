@@ -73,9 +73,7 @@ export const airport = [
   { src: "assets/airport/bombay-sapphire-pavilion.jpg", title: "Bombay Sapphire - Stir Creativity", note: "Curved glass pavilion and cocktail bar" },
   { src: "assets/airport/miss-dior-blooming.jpg", title: "Miss Dior - Blooming Bouquet", note: "Floral wrapped counter and plinth" },
   { src: "assets/airport/patron-tequila-bar.jpg", title: "Patrón - Tequila bar", note: "Tasting bar with screen tower" },
-  { src: "assets/airport/fragrance-light-plinths.jpg", title: "Fragrance pop-up", note: "Fluted light plinths on a coloured floor" },
   { src: "assets/airport/spirits-value-plinth.jpg", title: "Duty Free - 43% more value", note: "Spirits value plinth" },
-  { src: "assets/airport/shiseido-future-proof-2.jpg", title: "Shiseido - second angle", note: "Counter wrap and floor graphic" },
 ];
 
 export const threeD = {
@@ -159,6 +157,7 @@ export const experience = [
   },
   {
     company: "Vanity Group",
+    earlier: true,
     role: "Brand Designer",
     dates: "May 2014 - Mar 2015",
     points: [
@@ -168,6 +167,7 @@ export const experience = [
   },
   {
     company: "OSS Digital",
+    earlier: true,
     role: "Graphic Designer",
     dates: "Mar 2013 - May 2014",
     points: [
@@ -177,12 +177,14 @@ export const experience = [
   },
   {
     company: "Print Station",
+    earlier: true,
     role: "Graphic Designer & Large-Format Operator",
     dates: "Apr 2012 - Mar 2013",
     points: ["Designed posters, business cards and flyers for all kinds of clients, and ran the large-format printers."],
   },
   {
     company: "The One Magazine",
+    earlier: true,
     role: "Layout Designer",
     dates: "Dec 2009 - Apr 2011",
     points: ["Laid out the magazine and retouched the cover shoots in Photoshop."],
