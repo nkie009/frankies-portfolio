@@ -54,7 +54,8 @@ export default function App() {
               <p className="hint">↖ Move your cursor over my name</p>
             </div>
             <div className="hero-photo">
-              <img src="assets/frankie_pic_v2.jpg" alt="Frankie Tsoi" />
+              <img className="photo-bw" src="assets/frankie-bw.jpg" alt="Frankie Tsoi" />
+              <img className="photo-colour" src="assets/frankie-colour.jpg" alt="" aria-hidden="true" />
             </div>
           </div>
           <div className="wrap">

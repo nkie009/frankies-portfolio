@@ -110,9 +110,6 @@ export const threeD = {
     { src: "assets/3d/rivers-baldivis-render.jpg", title: "Rivers Baldivis store concept", note: "Full store layout with fixtures and posters" },
     { src: "assets/3d/rivers-sip-splash-render.jpg", title: "Rivers Sip & Splash", note: "3D merchandising mock-up to plan the in-store display" },
     { src: "assets/3d/marc-jacobs-render-2.jpg", title: "Marc Jacobs - alternate view", note: "Hanging floral canopy and fragrance tower" },
-    { src: "assets/3d/rivers-baldivis-front.jpg", title: "Rivers Baldivis - shopfront", note: "Window and entry elevation render" },
-    { src: "assets/3d/rivers-tex-render.jpg", title: "Rivers-Tex - plan view", note: "Customer flow through the fixtures" },
-    { src: "assets/3d/under-armour-built-2.jpg", title: "Under Armour - as built", note: "The finished shop-in-shop on the floor" },
     { src: "assets/3d/appelles-packaging.jpg", title: "Appelles packaging", note: "Packaging design, die-line and 3D mock-up" },
   ],
 };
