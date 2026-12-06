@@ -28,11 +28,12 @@ export default function App() {
         <div className="wrap header-inner">
           <a href="#top" className="logo">F<span>.</span>T</a>
           <nav>
+            <a href="#previews">Work</a>
             <a href="#ai">AI workflow</a>
-            <a href="#play">Playground</a>
+            <a href="#experience">Experience</a>
             <a href="#3d">3D</a>
             <a href="#airport">Retail</a>
-            <a href="#experience">Experience</a>
+            <a href="#play">Playground</a>
             <a href="#contact" className="nav-cta">Contact</a>
           </nav>
         </div>
@@ -49,7 +50,7 @@ export default function App() {
               <div className="hero-actions">
                 <a className="btn btn-primary" href={`mailto:${profile.email}`}>Get in touch</a>
                 <a className="btn" href="Frankie-Tsoi-CV.pdf" download>Download CV ↓</a>
-                <a className="btn btn-ghost" href="#play">Try the playground</a>
+                <a className="btn btn-ghost" href="#previews">See my work</a>
               </div>
               <p className="hint">↖ Move your cursor over my name</p>
             </div>
@@ -67,22 +68,7 @@ export default function App() {
           </div>
         </section>
 
-        <Section id="ai" label="01 - AI workflow" title="How I build with AI"
-          intro="I use Claude, connected to SeenThis Studio through its MCP, to brief, build, check and share ads by chatting.">
-          <FlowGraphic steps={studioFlow} />
-          <WinsGraphic wins={studioWins} />
-          <div className="prompts-mini">
-            <h3>A few prompts I use</h3>
-            <PromptDemo prompts={prompts} />
-          </div>
-        </Section>
-
-        <Section id="play" label="02 - Playground" title="Try building a banner" tone="tone-blue"
-          intro="This is the kind of HTML, CSS and JavaScript I write every day. Change the colour, headline or button effect, then have a look at the code.">
-          <AdPlayground />
-        </Section>
-
-        <Section id="previews" label="03 - Selected work" title="Selected work"
+        <Section id="previews" label="01 - Selected work" title="Selected work"
           intro="Some past campaigns I built. They open in the same preview page our clients see.">
           <a className="featured" href={featured.url} target="_blank" rel="noreferrer">
             <span className="featured-tag">Featured in {featured.source}</span>
@@ -105,6 +91,31 @@ export default function App() {
           </div>
         </Section>
 
+        <Section id="ai" label="02 - AI workflow" title="How I build with AI"
+          intro="I use Claude, connected to SeenThis Studio through its MCP, to brief, build, check and share ads by chatting.">
+          <FlowGraphic steps={studioFlow} />
+          <WinsGraphic wins={studioWins} />
+          <div className="prompts-mini">
+            <h3>A few prompts I use</h3>
+            <PromptDemo prompts={prompts} />
+          </div>
+        </Section>
+
+        <Section id="experience" label="03 - Experience" title="Work history">
+          <ol className="timeline">
+            {experience.map((e) => (
+              <li key={e.role + e.dates}>
+                <div className="t-dates">{e.dates}</div>
+                <div className="t-body">
+                  <h3>{e.role}</h3>
+                  <p className="t-company">{e.company}</p>
+                  <ul>{e.points.map((p) => <li key={p}>{p}</li>)}</ul>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
         <Section id="3d" label="04 - 3D design" title="SketchUp renders vs the real thing"
           intro="Before ads, I designed retail spaces in 3D. Clients approved my SketchUp renders, then the stores were built. Drag the slider to compare.">
           <div className="compares">
@@ -119,19 +130,9 @@ export default function App() {
           <Gallery items={airport} />
         </Section>
 
-        <Section id="experience" label="06 - Experience" title="Work history">
-          <ol className="timeline">
-            {experience.map((e) => (
-              <li key={e.role + e.dates}>
-                <div className="t-dates">{e.dates}</div>
-                <div className="t-body">
-                  <h3>{e.role}</h3>
-                  <p className="t-company">{e.company}</p>
-                  <ul>{e.points.map((p) => <li key={p}>{p}</li>)}</ul>
-                </div>
-              </li>
-            ))}
-          </ol>
+        <Section id="play" label="06 - Playground" title="Try building a banner" tone="tone-blue"
+          intro="This is the kind of HTML, CSS and JavaScript I write every day. Change the colour, headline or button effect, then have a look at the code.">
+          <AdPlayground />
         </Section>
 
         <Section id="skills" label="07 - Skills" title="Skills">
