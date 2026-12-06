@@ -161,7 +161,7 @@ export default function App() {
 
         <section id="contact" className="contact">
           <div className="wrap">
-            <p className="label">09 - Contact</p>
+            <p className="label">08 - Contact</p>
             <h2>Let's work together</h2>
             <a className="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
             <div className="contact-links">
