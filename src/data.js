@@ -21,7 +21,7 @@ export const stats = [
 ];
 
 export const studioFlow = [
-  { step: "Brief", icon: "brief", short: "Brief, sizes and brand site into Claude", body: "I give Claude the brief, the sizes and the brand's website. It's connected to SeenThis Studio through the Studio MCP, so it works right inside the platform." },
+  { step: "Brief", icon: "brief", short: "Brief, sizes and brand site into Claude", body: "I give Claude the brief, the sizes and the brand's website. It's connected to SeenThis Studio so it works right inside the platform." },
   { step: "Brand pull", icon: "brand", short: "Fonts, logo and colours from the site", body: "It grabs the fonts, logo, colours and button style from the brand's site, so I don't have to go looking for assets." },
   { step: "Build", icon: "build", short: "Every size at once, as editable layers", body: "It builds all the sizes at once (970×250, 300×600, 300×250, 320×50, 728×90, 160×600) as normal Studio layers, so I can still edit everything." },
   { step: "Check", icon: "check", short: "I review, fix and test trackers", body: "I check every size, fix the animation and copy, and test the click trackers before they go on. I never change trackers the client gives us." },
@@ -38,28 +38,18 @@ export const studioWins = [
 export const prompts = [
   {
     label: "Build hybrids",
-    text: "Build hybrids for the Summer Sale. Pull fonts, logo, colours and the CTA button style from the brand's website. Headline: \"Summer starts here\". Use the supplied 15s video and end on the logo with Shop now. Check the click tracker works before applying it, and don't modify it.",
-    log: ["Reading brief", "Fetching brand fonts, logo and colours", "Creating 6 sizes from 970×250 to 160×600", "Adding video, headline and end frame", "Testing click tracker: fires", "Preview ready for review"],
+    text: "Build hybrids for the Summer Sale in all six sizes. Pull fonts, logo and colours from the brand's site and use the supplied 15s video.",
+    log: ["Fetching brand fonts, logo and colours", "Creating 6 sizes", "Adding video and end frame", "Preview ready"],
   },
   {
-    label: "Animate from reference",
-    text: "Here's a reference video. Recreate the motion as a 1080×1080 and a 300×250: gold shimmer across the headline, staggered entrance for the three stats, loop twice, then hold on the end frame.",
-    log: ["Analysing reference timing", "Building shimmer as a native animation", "Staggering stat entrances by 150ms", "Setting 2 loops + end-frame hold", "Rendering both sizes", "Preview ready for review"],
-  },
-  {
-    label: "Client template",
-    text: "Turn this 371×660 video carousel into a Studio template the client can clone. Keep the chapter times in one obvious place so they can change them without touching anything else.",
-    log: ["Inspecting carousel structure", "Moving chapter times into one config", "Locking layout, exposing editable fields", "Saving as Studio template", "Cloning once to test", "Template ready to share"],
-  },
-  {
-    label: "Studio feed",
-    text: "Connect the live odds feed to this banner set as a Studio data source. Show home, draw and away odds for the next match, refresh every few minutes, and fall back to the animated end frame if the feed is empty.",
-    log: ["Creating data source from the feed", "Mapping home, draw and away fields", "Binding odds to text layers in every size", "Setting refresh interval and fallback", "Previewing with live data", "Ready for review"],
+    label: "Live data feed",
+    text: "Connect the live odds feed to this banner set. Show the next match's odds and fall back to the end frame if the feed is down.",
+    log: ["Creating data source", "Binding odds to every size", "Setting the fallback", "Preview ready"],
   },
   {
     label: "Tracker QA",
-    text: "Open the preview, capture every network request when the ad is clicked, and list which trackers fire. Flag anything that doesn't, but don't change it.",
-    log: ["Opening the preview", "Recording network traffic", "Clicking each creative", "3 of 3 trackers fired", "No issues to flag", "QA report ready"],
+    text: "Click every creative in the preview and list which trackers fire. Flag anything that doesn't, but don't change it.",
+    log: ["Recording network traffic", "Clicking each creative", "3 of 3 trackers fired", "QA report ready"],
   },
 ];
 
@@ -71,8 +61,8 @@ export const featured = {
 };
 
 export const previews = [
-  { thumb: "assets/work/cupra-formentor.jpg", title: "CUPRA Formentor - multi-video click", tag: "MCP build", meta: "Video chapter carousel · 300×600, 371×660", url: "https://studio.seenthis.co/preview/cmx6zng8e00ra1abt7fw2rvin.2:a52b951f4202a22d69beb3a85da25f0cbee405f44dd9980d1cd7102a702a9f5a" },
-  { thumb: "assets/work/stake-live-odds.jpg", title: "Stake DK - live odds", tag: "MCP build", meta: "Live data feed · 6 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
+  { thumb: "assets/work/cupra-formentor.jpg", title: "CUPRA Formentor - multi-video click", tag: "AI-assisted build", meta: "Video chapter carousel · 300×600, 371×660", url: "https://studio.seenthis.co/preview/cmx6zng8e00ra1abt7fw2rvin.2:a52b951f4202a22d69beb3a85da25f0cbee405f44dd9980d1cd7102a702a9f5a" },
+  { thumb: "assets/work/stake-live-odds.jpg", title: "Stake DK - live odds", tag: "AI-assisted build", meta: "Live data feed · 6 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
   { thumb: "assets/work/sbs-australian-wars.jpg", title: "SBS - Australian Wars", tag: "After Effects", meta: "Narrative video · full IAB size set", url: "https://ad-previews.seenthis.co/play/Dbsbk_LTF.0:c22451c8d5fef60cf71e45f581967713d7cf3e3598ec82d976f26e577a0c4444" },
   { thumb: "assets/work/adobe-swatch-hover.jpg", title: "Adobe CPG India Q4'25 - swatch hover", tag: "Interactive", meta: "Hover-to-reveal swatches · 970×250, 728×90, 300×600, 300×250", url: "https://ad-previews.seenthis.co/play/EBR3liHCv.0:aef3111ac7dd5e1764aac332c8470c972f347922144c3b4077db38b45595b9e9" },
 ];
@@ -120,7 +110,7 @@ export const experience = [
     role: "Technical Creative Producer (Ad Ops), ANZ",
     dates: "May 2022 - Present",
     points: [
-      "The only technical producer in Australia. I build rich media and video ads in HTML, CSS and JavaScript, and in SeenThis Studio using AI and the Studio MCP.",
+      "The only technical producer in Australia. I build rich media and video ads in HTML, CSS and JavaScript, and in SeenThis Studio with AI-assisted production.",
       "Built the live-streamed banner ads for THE ICONIC's 'Got You Looking' campaign with Dentsu Creative and Love Media.",
       "Run Studio demos for clients and help the sales team scope jobs and give creative ideas.",
       "Look after publisher relationships and fix tag and tracking issues.",
@@ -132,7 +122,7 @@ export const experience = [
     role: "Design Coordinator (Team Leader)",
     dates: "May 2019 - Dec 2021",
     points: [
-      "Got promoted to team leader. I gave out jobs to the design team and made sure everything went out on time.",
+      "Got promoted to team leader. I allocated jobs to the design team and made sure everything went out on time.",
       "Looked after every stage of production, from layout to organising print, for brand pop-ups at Sydney International Airport.",
       "Checked final layouts and suggested changes before they went to the client.",
     ],
@@ -201,7 +191,7 @@ export const experience = [
 
 export const skills = [
   { group: "Ad tech & production", items: ["Rich media ads", "SeenThis Studio", "Tag & tracker QA", "Platform demos", "Publisher relations", "Project management"] },
-  { group: "Code & AI", items: ["HTML5", "CSS / SCSS", "JavaScript", "React", "Vue", "Ruby on Rails", "Git", "Claude + MCP", "Prompt design"] },
+  { group: "Code & AI", items: ["HTML5", "CSS / SCSS", "JavaScript", "React", "Vue", "Ruby on Rails", "Git", "AI tools (Claude)"] },
   { group: "3D & spatial", items: ["SketchUp", "3D rendering", "V-Ray", "Rhino", "Store & pop-up design", "Fixture & POS design", "Floorplans & elevations"] },
   { group: "Design & motion", items: ["Photoshop", "Illustrator", "InDesign", "After Effects", "Premiere Pro", "Packaging & die-lines", "Finished art"] },
 ];

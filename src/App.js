@@ -67,23 +67,22 @@ export default function App() {
           </div>
         </section>
 
-        <Section id="ai" label="01 - AI workflow" title="How I use the Studio MCP"
-          intro="Claude, connected to SeenThis Studio. I brief, build, check and share ads by chatting.">
+        <Section id="ai" label="01 - AI workflow" title="How I build with AI"
+          intro="I use Claude, connected to SeenThis Studio through its MCP, to brief, build, check and share ads by chatting.">
           <FlowGraphic steps={studioFlow} />
           <WinsGraphic wins={studioWins} />
+          <div className="prompts-mini">
+            <h3>A few prompts I use</h3>
+            <PromptDemo prompts={prompts} />
+          </div>
         </Section>
 
-        <Section id="prompts" label="02 - Prompting" title="Prompts I use"
-          intro="A good result starts with a clear brief. Click a prompt to see what happens next.">
-          <PromptDemo prompts={prompts} />
-        </Section>
-
-        <Section id="play" label="03 - Playground" title="Try building a banner" tone="tone-blue"
+        <Section id="play" label="02 - Playground" title="Try building a banner" tone="tone-blue"
           intro="This is the kind of HTML, CSS and JavaScript I write every day. Change the colour, headline or button effect, then have a look at the code.">
           <AdPlayground />
         </Section>
 
-        <Section id="previews" label="04 - Selected work" title="Selected work"
+        <Section id="previews" label="03 - Selected work" title="Selected work"
           intro="Some past campaigns I built. They open in the same preview page our clients see.">
           <a className="featured" href={featured.url} target="_blank" rel="noreferrer">
             <span className="featured-tag">Featured in {featured.source}</span>
@@ -106,7 +105,7 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="3d" label="05 - 3D design" title="SketchUp renders vs the real thing"
+        <Section id="3d" label="04 - 3D design" title="SketchUp renders vs the real thing"
           intro="Before ads, I designed retail spaces in 3D. Clients approved my SketchUp renders, then the stores were built. Drag the slider to compare.">
           <div className="compares">
             {threeD.compare.map((c) => <RenderCompare key={c.title} item={c} />)}
@@ -115,12 +114,12 @@ export default function App() {
           <Gallery items={threeD.projects} variant="grid3" />
         </Section>
 
-        <Section id="airport" label="06 - Retail design" title="Sydney Airport pop-ups"
+        <Section id="airport" label="05 - Retail design" title="Sydney Airport pop-ups"
           intro="At Art & Soul I designed and looked after brand pop-ups at Sydney International Airport. Click a photo to see it bigger.">
           <Gallery items={airport} />
         </Section>
 
-        <Section id="experience" label="07 - Experience" title="Work history">
+        <Section id="experience" label="06 - Experience" title="Work history">
           <ol className="timeline">
             {experience.map((e) => (
               <li key={e.role + e.dates}>
@@ -135,7 +134,7 @@ export default function App() {
           </ol>
         </Section>
 
-        <Section id="skills" label="08 - Skills" title="Skills">
+        <Section id="skills" label="07 - Skills" title="Skills">
           <div className="skills">
             {skills.map((g) => (
               <div key={g.group}>
