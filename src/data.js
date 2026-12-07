@@ -62,7 +62,7 @@ export const featured = {
 
 export const previews = [
   { thumb: "assets/work/cupra-formentor.jpg", title: "CUPRA Formentor - multi-video click", tag: "AI-assisted build", meta: "Video chapter carousel · 300×600, 371×660", url: "https://studio.seenthis.co/preview/cmx6zng8e00ra1abt7fw2rvin.2:a52b951f4202a22d69beb3a85da25f0cbee405f44dd9980d1cd7102a702a9f5a" },
-  { thumb: "assets/work/stake-live-odds.jpg", title: "Stake DK - live odds", tag: "AI-assisted build", meta: "Live data feed · 6 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
+  { thumb: "assets/work/stake-live-odds.jpg", title: "Stake DK - live odds", tag: "AI-assisted build", meta: "Live data feed · 7 animated sizes", url: "https://studio.seenthis.co/preview/cmx590eeq00e81bd6so8r5zbv.0:0375d8be98425902000a4d66402f2621f759d2d2fc691c875d5a31015b02479a" },
   { thumb: "assets/work/sbs-australian-wars.jpg", title: "SBS - Australian Wars", tag: "After Effects", meta: "Narrative video · full IAB size set", url: "https://ad-previews.seenthis.co/play/Dbsbk_LTF.0:c22451c8d5fef60cf71e45f581967713d7cf3e3598ec82d976f26e577a0c4444" },
   { thumb: "assets/work/adobe-swatch-hover.jpg", title: "Adobe CPG India Q4'25 - swatch hover", tag: "Interactive", meta: "Hover-to-reveal swatches · 970×250, 728×90, 300×600, 300×250", url: "https://ad-previews.seenthis.co/play/EBR3liHCv.0:aef3111ac7dd5e1764aac332c8470c972f347922144c3b4077db38b45595b9e9" },
 ];
@@ -71,7 +71,7 @@ export const airport = [
   { src: "assets/airport/shiseido-future-proof.jpg", title: "Shiseido - The Future-Proof", note: "Ginza crossing pop-up with lit counter and hero column" },
   { src: "assets/airport/bvlgari-christmas.jpg", title: "Bvlgari & Calvin Klein - Christmas", note: "Festive islands with suspended light frames" },
   { src: "assets/airport/bombay-sapphire-pavilion.jpg", title: "Bombay Sapphire - Stir Creativity", note: "Curved glass pavilion and cocktail bar" },
-  { src: "assets/airport/miss-dior-blooming.jpg", title: "Miss Dior - Blooming Bouquet", note: "Floral wrapped counter and plinth" },
+  { src: "assets/airport/miss-dior-blooming.jpg", title: "Miss Dior - Blooming Bouquet", note: "Floral-wrapped counter and plinth" },
   { src: "assets/airport/patron-tequila-bar.jpg", title: "Patrón - Tequila bar", note: "Tasting bar with screen tower" },
   { src: "assets/airport/spirits-value-plinth.jpg", title: "Duty Free - 43% more value", note: "Spirits value plinth" },
 ];
