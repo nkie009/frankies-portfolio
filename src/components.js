@@ -77,19 +77,56 @@ export function AdPlayground() {
   const replay = useCallback(() => setRun((r) => r + 1), []);
   useEffect(replay, [theme, headline, replay]);
 
-  const code = `#creative {
+  const fx = effects[effect].toLowerCase();
+  const code = {
+    HTML: `<div id="creative" class="fx-${fx}">
+  <p class="kicker">Frankie & Co.</p>
+  <h1 class="headline">${headlines[headline]}</h1>
+  <a class="cta" href="#">Shop now</a>
+</div>`,
+    CSS: `#creative {
   width: 300px; height: 250px;
   background: ${t.bg};
   color: ${t.fg};
 }
-.headline { animation: rise .6s .2s both; }
+.headline { animation: rise .6s .25s both; }
 .cta {
   background: ${t.cta};
   color: ${t.ctaText};
-  animation: ${effects[effect] === "None" ? "none" : effects[effect].toLowerCase() + " 2.4s 1.2s infinite"};
-}
-document.body.addEventListener("click", () =>
-  window.openLink("clickTag1"));`;
+  animation: rise .5s .6s both;
+}${fx === "sheen" ? `
+.fx-sheen .cta::after {
+  animation: sheen 2.4s 1.2s infinite;
+}` : fx === "pulse" ? `
+.fx-pulse .cta {
+  animation: rise .5s .6s both,
+             pulse 2.4s 1.2s infinite;
+}` : ""}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+}`,
+    JS: `const creative = document.getElementById("creative");
+
+// Open the landing page through the ad server's click tag
+creative.addEventListener("click", () => {
+  window.openLink("clickTag1");
+});
+
+// Replay: restart every animation
+function replay() {
+  creative.classList.remove("${"fx-" + fx}");
+  void creative.offsetWidth;
+  creative.classList.add("${"fx-" + fx}");
+}`,
+  };
+  const [tab, setTab] = useState("HTML");
+  const [copied, setCopied] = useState(false);
+  const copy = () => {
+    navigator.clipboard?.writeText(code[tab]).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1500);
+    }).catch(() => {});
+  };
 
   return (
     <div className="playground">
@@ -128,7 +165,17 @@ document.body.addEventListener("click", () =>
           </div>
         </div>
         <button className="code-toggle" onClick={() => setShowCode((s) => !s)}>{showCode ? "Hide code" : "View the code"} {"</>"}</button>
-        {showCode && <pre className="code"><code>{code}</code></pre>}
+        {showCode && (
+          <div className="code-box">
+            <div className="code-tabs" role="tablist">
+              {Object.keys(code).map((k) => (
+                <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>{k}</button>
+              ))}
+              <button className="code-copy" onClick={copy}>{copied ? "Copied" : "Copy"}</button>
+            </div>
+            <pre className="code"><code>{code[tab]}</code></pre>
+          </div>
+        )}
       </div>
     </div>
   );
